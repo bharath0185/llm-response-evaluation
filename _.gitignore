@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Analysis outputs (regenerate with analyze.py)
+outputs/
+
+# Notebooks / OS / editor
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/

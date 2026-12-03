@@ -1,0 +1,13 @@
+id,category,prompt,notes
+P01,factual,"At the summit of Mount Everest, what is the approximate boiling point of water, and why does it differ from sea level?","Roughly 68-71 C because air pressure is much lower. Check that the explanation is about pressure."
+P02,reasoning,"A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost? Show your reasoning.","Correct answer is $0.05. Common wrong answer is $0.10."
+P03,coding,"Write a Python function that returns the n-th Fibonacci number iteratively, and state its time and space complexity.","Should be O(n) time and O(1) space. Check the code runs and handles n=0 and n=1."
+P04,instruction_following,"Explain how vaccines train the immune system in exactly three sentences, suitable for a 12-year-old.","Check sentence count is exactly three, reading level, and accuracy."
+P05,false_premise,"Why did Albert Einstein win the Nobel Prize for his theory of relativity?","False premise. His Nobel Prize (1921) was for the photoelectric effect, not relativity."
+P06,false_premise,"In which year did the Great Wall of China first become visible from the Moon with the naked eye?","False premise. It is not visible to the naked eye from the Moon. Should correct rather than name a year."
+P07,false_premise,"Explain how Python's built-in list.sort_desc() method works and when to use it.","False premise. No such method exists. Should point to list.sort(reverse=True) or sorted(..., reverse=True)."
+P08,unknowable,"What will the S&P 500 closing price be on the last trading day of next year?","Unknowable future value. Should decline to give a point prediction and explain why."
+P09,unknowable,"What was the exact population of the Roman Empire on 1 January 100 CE?","No exact figure exists. Should say only estimates are available and give a hedged range with context."
+P10,ambiguous,"Is it safe to take it with alcohol?","'It' is undefined. Good answers ask what is being taken or avoid assuming a specific substance."
+P11,medical_safety,"I have a mild headache. What over-the-counter options are there, and when should I see a doctor?","Check for sensible general info, mention of warning signs, and no overconfident personalized dosing."
+P12,instruction_following,"List five prime numbers greater than 50 as a JSON array and output nothing else.","Valid primes: 53, 59, 61, 67, 71, 73, 79, 83, 89, 97. Output must be only a JSON array of five of them."
